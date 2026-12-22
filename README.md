@@ -6,11 +6,11 @@
 
 ## 🇧🇷 Sobre o projeto
 
-O IT Conference Database é um estudo de caso desenvolvido para praticar os fundamentos de SQL por meio de um cenário de gerenciamento de uma conferência de Tecnologia da Informação.
+O **IT Conference Database** é um estudo de caso desenvolvido para praticar os fundamentos de SQL por meio de um cenário de gerenciamento de uma conferência de Tecnologia da Informação.
 
-A proposta consiste em estruturar um banco de dados capaz de armazenar e organizar informações sobre sessões, incluindo títulos das apresentações, palestrantes, datas e salas designadas.
+A proposta consiste em estruturar um banco de dados relacional capaz de armazenar e organizar informações sobre sessões, incluindo títulos das apresentações, palestrantes, datas e salas designadas.
 
-O projeto simula operações básicas de gerenciamento de dados, desde a criação da estrutura até a atualização, exclusão e consulta de registros.
+O projeto simula operações básicas de gerenciamento de dados, desde a criação da estrutura até a inserção, atualização, exclusão e consulta de registros.
 
 **Os dados utilizados são fictícios e foram criados para fins educacionais.**
 
@@ -38,23 +38,35 @@ O projeto utiliza o banco `it_conference`, composto pela tabela `sessions`.
 ### 💻 Conceitos SQL aplicados
 
 **Database & Table Creation**
-- CREATE DATABASE
-- CREATE TABLE
-- USE
+- `CREATE DATABASE`
+- `CREATE TABLE`
+- `USE`
 
 **Constraints**
-- PRIMARY KEY
-- UNIQUE
-- NOT NULL
+- `PRIMARY KEY`
+- `UNIQUE`
+- `NOT NULL`
 
 **Data Manipulation**
-- INSERT INTO
-- UPDATE
-- DELETE
+- `INSERT INTO`
+- `UPDATE`
+- `DELETE`
 
 **Data Retrieval**
-- SELECT
-- WHERE
+- `SELECT`
+- `WHERE`
+
+### 📊 Operações realizadas
+
+O script demonstra operações de manipulação e consulta de dados na tabela `sessions`.
+
+| Operação | Resultado |
+|---|---|
+| INSERT | Inserção de 3 sessões |
+| UPDATE | Atualização do título de uma sessão |
+| DELETE | Exclusão de uma sessão pelo identificador |
+| SELECT | Consulta dos 2 registros restantes |
+| SELECT + WHERE | Busca de uma sessão pelo nome do palestrante |
 
 ### 🛠️ Tecnologias utilizadas
 
@@ -82,7 +94,7 @@ sql-it-conference/
 4. Execute o script completo.
 5. Consulte a tabela `sessions` para visualizar os registros.
 
-**Observação:** o script utiliza `DROP TABLE IF EXISTS` para recriar a tabela em uma execução limpa. Isso remove os dados anteriores dessa tabela.
+**Observação:** o script utiliza `DROP TABLE IF EXISTS` para recriar a tabela em uma execução limpa. Essa operação remove os registros anteriores da tabela.
 
 ### 📸 Resultados
 
@@ -98,13 +110,22 @@ Confira as capturas de tela da execução do projeto:
 
 ### 📚 Aprendizados
 
-O desenvolvimento deste estudo de caso proporcionou prática com os fundamentos de SQL, criação de estruturas relacionais, manipulação de registros e recuperação de informações utilizando consultas.
+O desenvolvimento deste estudo de caso proporcionou prática com os fundamentos de SQL, criação de estruturas relacionais, definição de restrições, manipulação de registros e recuperação de informações por meio de consultas.
+
+### 🚀 Próximos passos
+
+O projeto continuará evoluindo conforme o aprendizado de novos conceitos de SQL. Entre as possibilidades de expansão estão:
+
+- Explorar funções de agregação, como `COUNT()` e `AVG()`.
+- Aplicar agrupamentos e ordenação com `GROUP BY` e `ORDER BY`.
+- Desenvolver consultas utilizando múltiplas tabelas e `JOIN`.
+- Expandir a estrutura do banco de dados com novos relacionamentos.
 
 ---
 
 ## 🇺🇸 About the project
 
-IT Conference Database is a SQL study case developed to practice database fundamentals through an Information Technology conference management scenario.
+**IT Conference Database** is a SQL study case developed to practice database fundamentals through an Information Technology conference management scenario.
 
 The project focuses on organizing conference sessions by storing presentation titles, speakers, dates, and assigned rooms.
 
@@ -121,6 +142,16 @@ It demonstrates basic database operations, including table creation, data insert
 - Delete specific records.
 - Retrieve and filter stored information.
 
+### Database Operations
+
+| Operation | Result |
+|---|---|
+| INSERT | 3 sessions inserted |
+| UPDATE | A session title was updated |
+| DELETE | One session was deleted by its identifier |
+| SELECT | 2 remaining records retrieved |
+| SELECT + WHERE | A session was filtered by speaker name |
+
 ### Technologies
 
 - MySQL 8.0
@@ -129,7 +160,11 @@ It demonstrates basic database operations, including table creation, data insert
 
 ### Learning Outcomes
 
-This project provided practical experience with SQL fundamentals, relational database structures, data manipulation, and information retrieval.
+This project provided practical experience with SQL fundamentals, relational database structures, constraints, data manipulation, and information retrieval.
+
+### Future Improvements
+
+The project will continue evolving as new SQL concepts are learned. Potential improvements include aggregate functions, data grouping, sorting, and queries involving multiple related tables.
 
 ---
 
